@@ -19,3 +19,4 @@ npx expo start
 | 9 | [09a-posts-feed](09a-posts-feed) | Dynamic route with [id] |
 | 9 | [09b-student-directory](09b-student-directory) | Query parameters for a course filter |
 | 9 | [09c-course-lessons](09c-course-lessons) | Two dynamic segments in one route |
+| 10 | [10-course-explorer](10-course-explorer) | Catch-all route and 404 page |
