@@ -14,3 +14,4 @@ npx expo start
 | 6 | [06a-instagram-stories](06a-instagram-stories) | Instagram stories with Tailwind classes |
 | 6 | [06b-login-screen](06b-login-screen) | Login form with validation |
 | 7 | [07a-profile-gallery](07a-profile-gallery) | Fetch profiles from an API with loading and error states |
+| 7 | [07b-endless-posts](07b-endless-posts) | Infinite scroll with FlatList |
