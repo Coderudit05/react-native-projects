@@ -21,3 +21,4 @@ npx expo start
 | 9 | [09c-course-lessons](09c-course-lessons) | Two dynamic segments in one route |
 | 10 | [10-course-explorer](10-course-explorer) | Catch-all route and 404 page |
 | 11 | [11-course-browser](11-course-browser) | Nested stacks, modal, push and replace |
+| 12 | [12-student-portal](12-student-portal) | Route groups, Context and protected screens |
