@@ -22,3 +22,4 @@ npx expo start
 | 10 | [10-course-explorer](10-course-explorer) | Catch-all route and 404 page |
 | 11 | [11-course-browser](11-course-browser) | Nested stacks, modal, push and replace |
 | 12 | [12-student-portal](12-student-portal) | Route groups, Context and protected screens |
+| 13 | [13-learning-dashboard](13-learning-dashboard) | Bottom tabs with a nested stack |
