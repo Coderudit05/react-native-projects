@@ -17,3 +17,4 @@ npx expo start
 | 7 | [07b-endless-posts](07b-endless-posts) | Infinite scroll with FlatList |
 | 8 | [08-campus-hub](08-campus-hub) | File-based routes, Link and router |
 | 9 | [09a-posts-feed](09a-posts-feed) | Dynamic route with [id] |
+| 9 | [09b-student-directory](09b-student-directory) | Query parameters for a course filter |
