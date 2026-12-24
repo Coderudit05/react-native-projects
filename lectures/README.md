@@ -24,3 +24,4 @@ npx expo start
 | 12 | [12-student-portal](12-student-portal) | Route groups, Context and protected screens |
 | 13 | [13-learning-dashboard](13-learning-dashboard) | Bottom tabs with a nested stack |
 | 14 | [14-campus-drawer](14-campus-drawer) | Drawer with a custom menu |
+| 15 | [15-platform-specific](15-platform-specific) | Android, iOS and web versions of a component |
