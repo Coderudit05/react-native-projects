@@ -20,3 +20,4 @@ npx expo start
 | 9 | [09b-student-directory](09b-student-directory) | Query parameters for a course filter |
 | 9 | [09c-course-lessons](09c-course-lessons) | Two dynamic segments in one route |
 | 10 | [10-course-explorer](10-course-explorer) | Catch-all route and 404 page |
+| 11 | [11-course-browser](11-course-browser) | Nested stacks, modal, push and replace |
