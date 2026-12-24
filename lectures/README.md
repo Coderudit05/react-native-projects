@@ -12,3 +12,4 @@ npx expo start
 | Lecture | Project | Topic |
 | --- | --- | --- |
 | 6 | [06a-instagram-stories](06a-instagram-stories) | Instagram stories with Tailwind classes |
+| 6 | [06b-login-screen](06b-login-screen) | Login form with validation |
