@@ -417,4 +417,4 @@ Two times: Privacy to Others, then Others to Home.
 
 ---
 
-**Previous:** [Lecture 7, loading data from an API](../07-fetching-data) · **Next:** Lecture 9, dynamic routes. Projects: [09a-posts-feed](../09a-posts-feed), [09b-student-directory](../09b-student-directory) and [09c-course-lessons](../09c-course-lessons)
+**Previous:** [Lecture 7, loading data from an API](../07-fetching-data) · **Next:** [Lecture 9, dynamic routes](../09-dynamic-routes). Projects: [09a-posts-feed](../09a-posts-feed), [09b-student-directory](../09b-student-directory) and [09c-course-lessons](../09c-course-lessons)
