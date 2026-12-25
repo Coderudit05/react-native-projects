@@ -2,6 +2,12 @@
 
 Finished projects for lectures 6 to 15, styled with Tailwind (NativeWind). Built with Expo SDK 58.
 
+## Lecture notes
+
+- [Lecture 6: Styling with NativeWind](06-nativewind)
+
+## Projects
+
 In any project folder:
 
 ```
