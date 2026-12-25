@@ -557,4 +557,4 @@ Use the `active:` prefix, for example `bg-blue-600 active:bg-blue-800`.
 
 ---
 
-**Next:** Lecture 7, loading real data from an API. Projects: [07a-profile-gallery](../07a-profile-gallery) and [07b-endless-posts](../07b-endless-posts).
+**Next:** [Lecture 7, loading real data from an API](../07-fetching-data). Projects: [07a-profile-gallery](../07a-profile-gallery) and [07b-endless-posts](../07b-endless-posts).
