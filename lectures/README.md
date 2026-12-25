@@ -6,6 +6,7 @@ Finished projects for lectures 6 to 15, styled with Tailwind (NativeWind). Built
 
 - [Lecture 6: Styling with NativeWind](06-nativewind)
 - [Lecture 7: Loading data from an API](07-fetching-data)
+- [Lecture 8: Navigation and file-based routing](08-navigation)
 
 ## Projects
 

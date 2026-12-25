@@ -4,7 +4,7 @@ import MenuCard from "../components/MenuCard";
 const menu = [
   { href: "/feed", title: "Feed", subtitle: "Latest posts from your batch" },
   { href: "/search", title: "Search", subtitle: "Jump to any screen by name" },
-  { href: "/me", title: "My profile", subtitle: "Your details and log out" },
+  { href: "/me", title: "My profile", subtitle: "Your name and batch" },
   { href: "/others", title: "Others", subtitle: "Privacy and analysis" },
 ];
 

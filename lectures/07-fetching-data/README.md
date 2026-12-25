@@ -476,4 +476,4 @@ Empty is a successful reply with zero items. `ListEmptyComponent` shows the mess
 
 ---
 
-**Previous:** [Lecture 6, NativeWind](../06-nativewind) · **Next:** Lecture 8, navigation. Project: [08-campus-hub](../08-campus-hub)
+**Previous:** [Lecture 6, NativeWind](../06-nativewind) · **Next:** [Lecture 8, navigation](../08-navigation). Project: [08-campus-hub](../08-campus-hub)
